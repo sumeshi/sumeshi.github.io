@@ -21,6 +21,16 @@ export const articles: MentionedArticle[] = [
       sourceJa: 'https://github.com/sumeshi/trivium',
       mentions: [
         {
+          date: '2026-12-06',
+          media: 'This Week in 4n6 / WEEK 49 - 2026',
+          url: 'https://thisweekin4n6.com/2026/12/06/week-49-2026/',
+        },
+        {
+          date: '2026-11-29',
+          media: 'This Week in 4n6 / WEEK 48 - 2026',
+          url: 'https://thisweekin4n6.com/2026/11/29/week-48-2026/',
+        },
+        {
           date: '2026-11-22',
           media: 'This Week in 4n6 / WEEK 47 - 2026',
           url: 'https://thisweekin4n6.com/2026/11/22/week-47-2026/',
@@ -33,6 +43,11 @@ export const articles: MentionedArticle[] = [
       sourceEn: '/posts/knowledges/windows-etl-analysis-101-en',
       sourceJa: '/posts/knowledges/windows-etl-analysis-101',
       mentions: [
+        {
+          date: '2026-11-25',
+          media: 'CCE Intelligence Hub / CCE Technical Intelligence Briefing - Volume 21',
+          url: 'https://intelligence.isfce.com/edition/volume-21-2026-11-25',
+        },
         {
           date: '2026-11-15',
           media: 'This Week in 4n6 / WEEK 46 - 2026',
@@ -156,6 +171,11 @@ export const articles: MentionedArticle[] = [
       sourceEn: '/posts/knowledges/windows-eventlog-analysis-101-en',
       sourceJa: '/posts/knowledges/windows-eventlog-analysis-101',
       mentions: [
+        {
+          date: '2026-11-25',
+          media: 'CCE Intelligence Hub / CCE Technical Intelligence Briefing - Volume 21',
+          url: 'https://intelligence.isfce.com/edition/volume-21-2026-11-25',
+        },
         {
           date: '2026-11-11',
           media: 'CCE Intelligence Hub / CCE Technical Intelligence Briefing - Volume 19',
