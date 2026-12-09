@@ -6,7 +6,21 @@
     <description>デジタルフォレンジック(DFIR), マルウェア解析, OSS開発などに関する活動をまとめた個人ブログ。</description>
     <language>ja</language>
     <atom:link href="https://sumeshi.github.io/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 08 Nov 2026 19:27:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:15:18 GMT</lastBuildDate>
+    <item>
+      <title>俺たちは雰囲気でログ調査をやっている</title>
+      <link>https://sumeshi.github.io/posts/works/vibe-based-log-analysis</link>
+      <guid isPermaLink="true">https://sumeshi.github.io/posts/works/vibe-based-log-analysis</guid>
+      <description>ログ調査って……雰囲気でやっていいのか！</description>
+      <pubDate>Wed, 09 Dec 2026 15:15:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>Vibe-Based Log Analysis</title>
+      <link>https://sumeshi.github.io/posts/works/vibe-based-log-analysis-en</link>
+      <guid isPermaLink="true">https://sumeshi.github.io/posts/works/vibe-based-log-analysis-en</guid>
+      <description>Wait, it&apos;s all vibes?</description>
+      <pubDate>Wed, 09 Dec 2026 15:15:18 GMT</pubDate>
+    </item>
     <item>
       <title>The World Ends with ETW</title>
       <link>https://sumeshi.github.io/posts/knowledges/windows-etl-analysis-101-en</link>
@@ -134,17 +148,17 @@
       <pubDate>Tue, 11 Aug 2026 06:11:34 GMT</pubDate>
     </item>
     <item>
-      <title>Do Local LLMs Dream of Forensic Investigators?</title>
-      <link>https://sumeshi.github.io/posts/works/do-localllms-dream-of-forensic-investigator-en</link>
-      <guid isPermaLink="true">https://sumeshi.github.io/posts/works/do-localllms-dream-of-forensic-investigator-en</guid>
-      <description>On the design philosophy behind FORENSIA, an AI digital forensics harness.</description>
-      <pubDate>Tue, 11 Aug 2026 06:10:56 GMT</pubDate>
-    </item>
-    <item>
       <title>ローカルLLMはフォレンジック調査官の夢を見るか？</title>
       <link>https://sumeshi.github.io/posts/works/do-localllms-dream-of-forensic-investigator</link>
       <guid isPermaLink="true">https://sumeshi.github.io/posts/works/do-localllms-dream-of-forensic-investigator</guid>
       <description>AIデジタルフォレンジックハーネス「FORENSIA」の設計思想について。</description>
+      <pubDate>Tue, 11 Aug 2026 06:10:56 GMT</pubDate>
+    </item>
+    <item>
+      <title>Do Local LLMs Dream of Forensic Investigators?</title>
+      <link>https://sumeshi.github.io/posts/works/do-localllms-dream-of-forensic-investigator-en</link>
+      <guid isPermaLink="true">https://sumeshi.github.io/posts/works/do-localllms-dream-of-forensic-investigator-en</guid>
+      <description>On the design philosophy behind FORENSIA, an AI digital forensics harness.</description>
       <pubDate>Tue, 11 Aug 2026 06:10:56 GMT</pubDate>
     </item>
     <item>
